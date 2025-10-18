@@ -1,0 +1,12 @@
+{
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:init": "tsx scripts/init-db.ts",
+    "db:init-assets": "tsx scripts/init-assets-db.ts",
+    "db:reset": "npm run db:init && npm run db:init-assets",
+    "setup": "npm run db:reset && npm run dev"
+  }
+}
